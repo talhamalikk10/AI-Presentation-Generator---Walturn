@@ -1,0 +1,40 @@
+# Core Framework (no compilation required)
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# AI and LLM
+langchain
+langgraph
+langchain-openai
+langchain-anthropic
+openai
+anthropic
+
+# HTTP and Async
+httpx
+aiofiles
+websockets
+
+# Development and Testing
+pytest
+pytest-asyncio
+black
+
+# Environment and Configuration
+python-dotenv
+python-jose[cryptography]
+
+# Logging and Monitoring
+structlog
+
+# Database
+sqlalchemy
+
+# Utilities
+jinja2
+markdown
+
+# Basic data processing (pre-compiled wheels available)
+numpy
